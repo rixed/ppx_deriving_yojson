@@ -1,10 +1,11 @@
+version: "3.9.1+variants"
 opam-version: "2.0"
 maintainer: "whitequark <whitequark@whitequark.org>"
 authors: [ "whitequark <whitequark@whitequark.org>" ]
 license: "MIT"
-homepage: "https://github.com/ocaml-ppx/ppx_deriving_yojson"
-bug-reports: "https://github.com/ocaml-ppx/ppx_deriving_yojson/issues"
-dev-repo: "git+https://github.com/ocaml-ppx/ppx_deriving_yojson.git"
+homepage: "https://github.com/rixed/ppx_deriving_yojson"
+bug-reports: "https://github.com/rixed/ppx_deriving_yojson/issues"
+dev-repo: "git+https://github.com/rixed/ppx_deriving_yojson.git"
 tags: [ "syntax" "json" ]
 build: [
   ["dune" "subst"] {dev}

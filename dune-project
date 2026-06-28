@@ -1,2 +1,3 @@
 (lang dune 1.0)
 (name ppx_deriving_yojson)
+(version v3.9.1+variants)

@@ -1,19 +1,12 @@
 unreleased
 ----------
 
+3.9.1+variants
+--------------
+
   * Support alternative representations of variants
     (#155)
     Anna Danilkin
-
-3.10.0
-------
-
-  * Bump to ppxlib.0.36.0, 5.2 AST
-    (#160)
-    @patricoferris
-  * Fix more `Poly_typ ([], ...)` nodes generation
-    #160
-    @NathanReb
 
 3.9.1
 -----
